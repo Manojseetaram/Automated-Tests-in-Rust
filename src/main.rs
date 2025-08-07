@@ -1,7 +1,6 @@
-use std::fs::File;
 
+use testing::iseven;
 fn main() {
-    println!("Hello, world!");
-    let x = File::create(".gitignore");
-    println!("{:?}",x)
+    let num = 5;
+    println!("Is {} even : {}" , num , iseven(num))
 }
